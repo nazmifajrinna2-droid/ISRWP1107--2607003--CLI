@@ -1,0 +1,23 @@
+NIM: 2607003
+cat > README.md <<'EOF'
+# Praktikum CLI ISRWP1107
+Nama: Nazmi Soraya Farinna
+NIM: 2607003
+Kelas: Sisfo A
+nano README.md
+cat > README.md <<'EOF'
+# Praktikum CLI ISRWP1107
+Nama: Nazmi Soraya Farinna
+NIM: 2607003
+cat > README.md <<'EOF'
+# Praktikum CLI ISRWP1107
+Nama: Nazmi Soraya Farinna
+NIM: 2607003
+Kelas: Sisfo A
+nano README.md
+clear
+
+nano README.md
+cat README.md 
+cd
+clear
